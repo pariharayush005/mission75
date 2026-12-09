@@ -87,6 +87,65 @@
 }
 @media(prefers-reduced-motion:reduce) {
   .sphere3d,.orbit3d { animation:none; }
+}/* MISSION 75 DARK MODE */
+body.dark {
+  --ink: #e8f5ec;
+  --muted: #a0b5a7;
+  --line: #294435;
+  background: #101b15;
+  color: #e8f5ec;
+}
+
+body.dark .top {
+  background: linear-gradient(135deg, #14271b, #1b3826);
+  border-color: #294435;
+}
+
+body.dark .card,
+body.dark .metric {
+  background: #19291f;
+  border-color: #294435;
+  color: #e8f5ec;
+}
+
+body.dark .hero {
+  background: linear-gradient(135deg, #07532e, #16834b);
+}
+
+body.dark .tabs {
+  background: #14231a;
+  border-color: #294435;
+}
+
+body.dark .tabs button {
+  color: #a0b5a7;
+}
+
+body.dark .tabs button.active {
+  color: #58d88b;
+}
+
+body.dark input {
+  background: #203328;
+  color: white;
+  border-color: #385443;
+}
+
+body.dark .bar,
+body.dark .cup {
+  background: #263c2e;
+  border-color: #42654c;
+  color: white;
+}
+
+body.dark .scene3d {
+  background: radial-gradient(ellipse, #254c34, #14231a);
+}
+
+body.dark .meal,
+body.dark .entry,
+body.dark .habit {
+  border-color: #294435;
 }</style></head><body><header class="top"><div class="brand">MISSION 75 🌿</div><h1>Let's get stronger.</h1><div class="muted" id="today"></div></header><main>
 <section id="home" class="page active"><div class="card hero"><div class="row"><div><div class="eyebrow">YOUR TRANSFORMATION</div><div class="big"><span id="heroW">89</span><small> kg</small> → 75<small> kg</small></div><div class="muted" style="color:#e5f7eb" id="left">14 kg to your goal</div></div><div class="ring" id="ring"><b id="pct">0%</b></div></div><div class="track"><span id="goalbar"></span></div><div class="row muted" style="color:#e5f7eb"><span>START 89 KG</span><span>GOAL 75 KG</span></div></div>
 <div class="stats"><div class="metric"><div class="muted">CURRENT WEIGHT</div><strong id="current">89.0 kg</strong><small id="change">Starting point</small></div><div class="metric"><div class="muted">CALORIE GUIDE</div><strong>1,800</strong><small>kcal / day</small></div><div class="metric"><div class="muted">WATER TODAY</div><strong id="waternum">0 / 8</strong><small>glasses</small></div><div class="metric"><div class="muted">DAILY HABITS</div><strong id="habitnum">0 / 6</strong><small>completed</small></div></div>
