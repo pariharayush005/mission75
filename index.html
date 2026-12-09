@@ -1,6 +1,35 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#16834b"><link rel="manifest" href="manifest.webmanifest"><title>MISSION 75</title><style>
 :root{--g:#16834b;--d:#0d6036;--m:#e8f7ee;--ink:#183326;--muted:#718278;--line:#e7f0e9}*{box-sizing:border-box}body{margin:0;background:#f4f8f5;color:var(--ink);font:15px system-ui;padding-bottom:82px}.top{padding:22px 20px;background:linear-gradient(135deg,#fff,#effaf3);border-bottom:1px solid var(--line)}.brand{font-size:13px;font-weight:900;letter-spacing:2px;color:var(--d)}h1{font-size:25px;margin:15px 0 3px}.muted{font-size:12px;color:var(--muted)}main{max-width:720px;margin:auto;padding:14px}.card{background:white;border:1px solid #edf3ee;border-radius:20px;padding:17px;margin:11px 0;box-shadow:0 8px 28px #1753300c}.hero{background:linear-gradient(140deg,#167e49,#23965a);color:white;border:0}.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.eyebrow{font-size:10px;letter-spacing:1.5px;font-weight:800;opacity:.8}.big{font-size:34px;font-weight:900;margin:6px 0}.ring{width:78px;height:78px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(#c7f5d7 var(--deg,0deg),#ffffff35 0);position:relative}.ring:before{content:"";position:absolute;inset:7px;background:#16834b;border-radius:50%}.ring b{position:relative}.track,.bar{height:9px;background:#eaf2ec;border-radius:20px;overflow:hidden}.track{background:#ffffff38;margin:12px 0 7px}.track span,.bar span{display:block;height:100%;background:#c9f4d8;width:0;border-radius:20px}.bar span{background:#38a968}.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:10px 0}.metric{background:#fff;border:1px solid var(--line);border-radius:17px;padding:13px}.metric strong{display:block;font-size:22px;color:var(--d);margin:5px 0}.metric small{color:var(--muted);font-size:11px}h2{font-size:17px;margin:0 0 12px}.pill{background:var(--m);color:var(--d);padding:6px 10px;border-radius:99px;font-size:10px;font-weight:800}input,button{font:inherit}input{min-width:0;padding:12px;border:1px solid #dce9df;border-radius:11px;flex:1;width:65%}form{display:flex;gap:8px;margin:10px 0}.btn{background:var(--g);color:white;border:0;border-radius:11px;padding:11px 15px;font-weight:750}.soft{background:var(--m);color:var(--d)}.entry,.meal{padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}.entry{display:flex;justify-content:space-between}.habit{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:13px}.habit input{flex:0;width:19px;height:19px;accent-color:var(--g)}.habit.done span{text-decoration:line-through;color:#91a096}.cups{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}.cup{width:34px;height:40px;border:1px solid #a8d9ba;border-radius:8px;background:#f5fcf7;color:var(--g)}.cup.on{background:#c9f0d6}.page{display:none}.page.active{display:block}.tabs{position:fixed;bottom:0;left:0;right:0;background:#ffffffed;border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:9px 3px calc(9px + env(safe-area-inset-bottom));z-index:4}.tabs button{background:none;border:0;color:#84948a;font-size:11px;font-weight:700}.tabs button.active{color:var(--g)}.tabs span{display:block;font-size:19px;margin-bottom:3px}.chart{width:100%;height:145px}.notice{font-size:11px;color:var(--muted);line-height:1.5}.section{font-weight:850;margin:19px 2px 10px}
-</style></head><body><header class="top"><div class="brand">MISSION 75 🌿</div><h1>Let's get stronger.</h1><div class="muted" id="today"></div></header><main>
+
+/* PREMIUM ANIMATIONS */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes gradientDrift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+@keyframes popIn {
+  0% { transform: scale(.75); opacity: .5; }
+  70% { transform: scale(1.12); }
+  100% { transform: scale(1); opacity: 1; }
+}
+.top { animation: fadeUp .65s ease-out both; }
+.hero {
+  background-size: 180% 180%;
+  animation: gradientDrift 9s ease-in-out infinite;
+}
+.card, .metric { animation: fadeUp .55s ease both; }
+.ring { transition: background .8s ease, transform .35s ease; }
+.track span, .bar span { transition: width .65s ease; }
+.btn, .tabs button, .cup {
+  transition: transform .18s ease, background .2s ease;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn:active, .cup:active { transform: scale(.94); }
+.cup.on { animation: popIn .28s ease both; }
+.page.active { animation: fadeUp .35s ease both; }</style></head><body><header class="top"><div class="brand">MISSION 75 🌿</div><h1>Let's get stronger.</h1><div class="muted" id="today"></div></header><main>
 <section id="home" class="page active"><div class="card hero"><div class="row"><div><div class="eyebrow">YOUR TRANSFORMATION</div><div class="big"><span id="heroW">89</span><small> kg</small> → 75<small> kg</small></div><div class="muted" style="color:#e5f7eb" id="left">14 kg to your goal</div></div><div class="ring" id="ring"><b id="pct">0%</b></div></div><div class="track"><span id="goalbar"></span></div><div class="row muted" style="color:#e5f7eb"><span>START 89 KG</span><span>GOAL 75 KG</span></div></div>
 <div class="stats"><div class="metric"><div class="muted">CURRENT WEIGHT</div><strong id="current">89.0 kg</strong><small id="change">Starting point</small></div><div class="metric"><div class="muted">CALORIE GUIDE</div><strong>1,800</strong><small>kcal / day</small></div><div class="metric"><div class="muted">WATER TODAY</div><strong id="waternum">0 / 8</strong><small>glasses</small></div><div class="metric"><div class="muted">DAILY HABITS</div><strong id="habitnum">0 / 6</strong><small>completed</small></div></div>
 <div class="card"><div class="row"><h2>⚖️ Weight tracker</h2><span class="pill">89 → 75 KG</span></div><form id="weightform"><input id="weight" type="number" min="30" max="300" step=".1" placeholder="Enter weight (kg)" required><button class="btn">Save</button></form><div id="history"></div></div>
